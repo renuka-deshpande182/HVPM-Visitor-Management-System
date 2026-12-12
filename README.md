@@ -6,9 +6,6 @@ The Visitor Management System is a web-based application designed to improve vis
 ## Project Role
 Front-End and Back-End Developer
 
-## Duration
-May 24 – July 24
-
 ## Technologies Used
 - HTML
 - CSS
