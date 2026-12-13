@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Form</title>
+    <style>
+        /* Moved link color styles to body */
+        body { background-image: url("images/h3.jpg"); background-repeat: no-repeat; background-size: cover; color: white; }
+        a { text-decoration: none; color: white; }
+        td { font-size: 17px; font-weight: bold; }
+    </style>
+    <script>
+        // Code to validate name textbox
+        function tname_check(v) {
+            if (v.trim() === "") {
+                alert("Name field cannot be left blank");
+                document.getElementById('tname').focus();
+            }
+        }
+
+        // Code to validate surname textbox
+        function tsname_check(v) {
+            if (v.trim() === "") {
+                alert("Surname field cannot be left blank");
+                document.getElementById('tsname').focus();
+            }
+        }
+
+        // Code to validate mobile textbox
+        function tmob_check(v) {
+            if (v.length !== 10) {
+                alert("The mobile number must be of 10 digits");
+                document.getElementById('tmob').focus();
+            }
+        }
+
+        // Code to validate email textbox
+        function email_check(v) {
+            var atpos = v.indexOf("@");
+            var dotpos = v.lastIndexOf(".");
+            if (atpos < 1 || dotpos < atpos + 2 || dotpos + 2 >= v.length) {
+                alert("Not a valid e-mail address");
+                document.getElementById("temail").focus();
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Code to display menu links -->
+    <div style="background-color: #5dade2; font-size: 20px; width: 100%; text-align: center;">
+        <table style="display: inline-block;">
+            <tr>
+                <td><a href="home.html">Home</a></td>
+                <td><a href="visitors.html">Visitors</a></td>
+                <td><a href="log1.html">Admin</a></td>
+            </tr>
+        </table>
+    </div>
+    <!-- Code to display horizontal lines -->
+    <hr style="border-color: #c39bd3; border-width: 6px 0;">
+    <!-- Code to display enquiry form -->
+    <div style="width: 350px; margin: 0 auto; background-color: #5499c7; padding: 20px;">
+        <form action="insertrec.php" method="post" enctype="multipart/form-data">
+            <table style="width: 100%; font-size: 17px; margin: 0 auto;">
+                <caption style="font-size: 18px; background-color: rgb(104, 40, 101);">Today Visitors Form</caption>
+                <tr>
+                    <td>Name</td>
+                    <td><input type="text" name="tname" id="tname" onblur="tname_check(this.value)"></td>
+                </tr>
+                <tr>
+                    <td>Surname</td>
+                    <td><input type="text" name="tsname" id="tsname" onblur="tsname_check(this.value)"></td>
+                </tr>
+                <tr>
+                    <td>Mob.No.</td>
+                    <td><input type="text" name="tmob" id="tmob" onblur="tmob_check(this.value)"></td>
+                </tr>
+                <tr>
+                    <td>E-mail</td>
+                    <td><input type="text" name="temail" id="temail" onblur="email_check(this.value)"></td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                    <td><input type="text" name="taddr"></td>
+                </tr>
+                <tr>
+                    <td>Visiting Purpose</td>
+                    <td><input type="text" name="purpose"></td>
+                </tr>
+                <tr>
+                    <td>Upload Image</td>
+                    <td><input type="file" name="image"></td>
+                </tr>
+                <tr>
+                    <td>Upload Aadhar ID</td>
+                    <td><input type="file" name="aadhar"></td>
+                </tr>
+                <tr>
+                    <td><label for="DateTime">Date and Time:</label></td>
+                    <td><input type="datetime-local" id="DateTime" name="DateTime" required></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input style="font-size: 16px; color: black; background-color: rgb(190, 118, 54);" type="submit" value="Intime">
+                        <input style="font-size: 16px; color: black; background-color: green;" type="button" value="Outtime">
+                        <input style="font-size: 16px; color: black; background-color: rgb(76, 205, 198);" type="button" value="Cancel">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

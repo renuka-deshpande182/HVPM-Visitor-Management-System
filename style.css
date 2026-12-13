@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #042132;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Add specific styles for each page as needed */
+/* For example: */
+
+/* Style for bookAppointment.html */
+#book-appointment {
+  background-color: #fff;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for HVPM College Information.html */
+#college-info {
+  background-color: #f8f8f8;
+  padding: 20px;
+}
+
+/* Style for index.html */
+#main-content {
+  background-color: #e6f7ff;
+  padding: 20px;
+}
+
+/* Style for login.html */
+#login-form {
+  background-color: #efefef;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  color: blue;
+}
+
+/* Style for selectCourse.html */
+.course-selection {
+  background-color: #f2f2f2;
+  padding: 20px;
+}

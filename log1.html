@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body{
+            width: 100vw;
+            height: 100vh;
+        }
+        .nav{
+            background-color: aqua;
+        }
+        a {
+            text-decoration: none;
+        }
+        td {
+            font-size: 17px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="nav">
+        <table cellspacing="18">
+            <tr>
+                <td ><a href="home.html"  style="color: deeppink;font-size: 19px;">Home</a></td>
+                <td ><a href="visitors.html" style="color: deeppink;font-size: 19px;">Visitors</a></td>
+                <td><a href="log1.html" style="color: deeppink;font-size: 19px;">Admin</a></td>
+            </tr>
+        </table>
+    </div>
+
+    <div style="position:absolute; left: 590px; top: 300px;right:600px; background-color: transparent;">
+        <form action="log.php" method="post">
+            <table cellpadding="25" background="transparent" style="border: 1px solid rgb(255, 2, 175);margin-top: 20px;">
+
+                <tr>
+                    <td style="color: rgb(12, 235, 0);">User ID</td>
+                    <td><input type="text" name="t1"></td>
+                </tr>
+                <tr>
+                    <td style="color:rgb(12, 235, 0);">Password</td>
+                    <td><input type="password" name="p1"></td>
+                </tr>
+                <tr>
+                   
+                    <td><input style="position:absolute; margin-left: 40px; margin-top: -20px;background-color: rgb(60, 199, 224);font-size: medium;" type="submit" value="Login"></td>
+                    <td><input style="position: absolute; margin-left: 60px; margin-top: -20px;background-color: rgb(60, 199, 224);font-size: medium;" type="button" value="Cancel"></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        a { text-decoration: none; }
+    </style>
+</head>
+<body link="red" alink="green" vlink="010444">
+
+    <!-- Code for displaying div for heading -->
+    <div style="font-size: 40px; color: #771126; background-color: rgb(240, 251, 179); width: 1600px; height: 60px; text-align: center; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+        <!-- Code to display pyramid logo before heading -->
+        <img src="images/h2.jpeg" width="125" height="63" style="vertical-align: middle;">
+        <font color="#F60A0A" style="vertical-align: middle;">Shri Hanuman Vyayam Prasarak Mandal Amravati.</font>
+    </div>
+    
+    <!-- Code to display menu links -->
+    <div style="background-color: #400153; font-size: 20px; width: 1600px;">
+        <table cellspacing="15">
+            <tr>
+                <td><a href="home.html" style="color: rgb(255, 0, 174);">Home</a></td>
+                <td><a href="visitors.html"style="color: rgb(255, 0, 174);">Visitors</a></td>
+                <td><a href="log1.html"style="color: rgb(255, 0, 174);">Admin</a></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Code to display initial image -->
+    <div style="width: 1600px; height: 5px;"></div>
+    <div style="width: 1600px;">
+        <img id="i1" src="images/xyz1.jpeg" width="1600" height="555">
+    </div>
+
+    <!-- JavaScript code for changing the image at regular interval -->
+    <script>
+        setInterval(function() { abc() }, 1000);
+        var i = 0;
+
+        function abc() {
+            i = i + 1;
+            if (i <= 5) {
+                document.getElementById("i1").src = "images/xyz" + i + ".jpeg";
+            } else {
+                i = 1;
+            }
+        }
+    </script>
+</body>
+</html>
